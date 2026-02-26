@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <title>Kullanıcı'nın Gerçek Web Sitesi Denemesi</title>
+    <style>
+        /* Genel ayarlar */
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            scroll-behavior: smooth;
+            background: #f4f4f4;
+        }
+
+        /* Üst Menü */
+        header {
+            background-color: #222;
+            color: white;
+            padding: 15px 0;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+        header h1 {
+            margin: 0;
+            font-size: 36px;
+            text-align: center;
+        }
+        nav {
+            margin-top: 10px;
+            text-align: center;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin: 0 20px;
+            font-size: 18px;
+            transition: color 0.3s;
+        }
+        nav a:hover {
+            color: #ff4500;
+        }
+
+        /* Hero alanı */
+        .hero {
+            background: linear-gradient(to right, #6a11cb, #2575fc);
+            color: white;
+            text-align: center;
+            padding: 120px 20px;
+        }
+        .hero h2 {
+            font-size: 70px;
+            margin: 0 0 20px 0;
+        }
+        .hero p {
+            font-size: 24px;
+            margin-bottom: 40px;
+        }
+        .hero button {
+            padding: 20px 40px;
+            font-size: 24px;
+            border: none;
+            border-radius: 10px;
+            background-color: #ff6347;
+            color: white;
+            cursor: pointer;
+            transition: background 0.3s;
+        }
+        .hero button:hover {
+            background-color: #e5533c;
+        }
+
+        /* Bölümler */
+        section {
+            padding: 80px 20px;
+        }
+        section h3 {
+            font-size: 40px;
+            color: #333;
+            text-align: center;
+            margin-bottom: 50px;
+        }
+
+        /* Özellikler */
+        .features {
+            display: flex;
+            justify-content: space-around;
+            flex-wrap: wrap;
+        }
+        .feature-box {
+            width: 300px;
+            background: #fff;
+            border-radius: 15px;
+            padding: 30px;
+            margin: 20px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            transition: transform 0.3s;
+        }
+        .feature-box:hover {
+            transform: translateY(-10px);
+        }
+        .feature-box h4 {
+            font-size: 24px;
+            color: #222;
+        }
+        .feature-box p {
+            font-size: 16px;
+            color: #555;
+        }
+
+        /* Hakkımızda */
+        .about {
+            background-color: #e8f0fe;
+            text-align: center;
+        }
+        .about p {
+            max-width: 800px;
+            margin: 0 auto;
+            font-size: 20px;
+            color: #333;
+        }
+
+        /* Galeri */
+        .gallery {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+        .gallery img {
+            width: 250px;
+            margin: 15px;
+            border-radius: 15px;
+            transition: transform 0.3s;
+        }
+        .gallery img:hover {
+            transform: scale(1.1);
+        }
+
+        /* İletişim */
+        .contact {
+            background-color: #f1f1f1;
+            text-align: center;
+        }
+        .contact input, .contact textarea {
+            padding: 10px;
+            width: 300px;
+            margin: 10px 0;
+            border-radius: 10px;
+            border: 1px solid #ccc;
+            font-size: 16px;
+        }
+        .contact button {
+            padding: 15px 30px;
+            font-size: 20px;
+            border: none;
+            border-radius: 10px;
+            background-color: #32cd32;
+            color: white;
+            cursor: pointer;
+            transition: background 0.3s;
+        }
+        .contact button:hover {
+            background-color: #228b22;
+        }
+
+        /* Footer */
+        footer {
+            background-color: #222;
+            color: white;
+            text-align: center;
+            padding: 30px 20px;
+        }
+
+    </style>
+</head>
+<body>
+
+    <!-- Üst Menü -->
+    <header>
+        <h1>Kullanıcı</h1>
+        <nav>
+            <a href="#anasayfa">Ana Sayfa</a>
+            <a href="#ozellikler">Özellikler</a>
+            <a href="#hakkimizda">Hakkımızda</a>
+            <a href="#galeri">Galeri</a>
+            <a href="#iletisim">İletişim</a>
+        </nav>
+    </header>
+
+    <!-- Hero -->
+    <section class="hero" id="anasayfa">
+        <h2>Hoş Geldin, Kullanıcı!</h2>
+        <p>Bu sayfa gerçek bir web sitesine benzeyen büyük bir ana sayfa denemesidir.</p>
+        <button onclick="alert('Butona tıkladın! 🚀')">Hadi Başlayalım</button>
+    </section>
+
+    <!-- Özellikler -->
+    <section class="features" id="ozellikler">
+        <h3>Özelliklerimiz</h3>
+        <div class="feature-box">
+            <h4>Modern Tasarım</h4>
+            <p>Renkli ve modern tasarım ile kullanıcı dostu bir deneyim sağlanır.</p>
+        </div>
+        <div class="feature-box">
+            <h4>Animasyonlar</h4>
+            <p>Hover ve tıklama animasyonları ile sayfa daha eğlenceli hale gelir.</p>
+        </div>
+        <div class="feature-box">
+            <h4>Büyük Başlıklar</h4>
+            <p>Sayfa başlıkları dikkat çeker ve kullanıcıyı karşılar.</p>
+        </div>
+    </section>
+
+    <!-- Hakkımızda -->
+    <section class="about" id="hakkimizda">
+        <h3>Hakkımızda</h3>
+        <p>Bu sayfa tamamen offline çalışıyor ve kullanıcı deneyimi için hazırlanmış bir örnektir. Gerçek web sitelerine benzeyen tasarım ve bölümler içerir.</p>
+    </section>
+
+    <!-- Galeri -->
+    <section class="gallery" id="galeri">
+        <h3>Galeri</h3>
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/47/PNG_transparency_demonstration_1.png/220px-PNG_transparency_demonstration_1.png" alt="Resim 1">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/Emoji_u1f600.svg/240px-Emoji_u1f600.svg.png" alt="Resim 2">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3f/Placeholder_view_vector.svg/220px-Placeholder_view_vector.svg.png" alt="Resim 3">
+    </section>
+
+    <!-- İletişim -->
+    <section class="contact" id="iletisim">
+        <h3>İletişim</h3>
+        <input type="text" placeholder="Adın">
+        <br>
+        <input type="email" placeholder="Email">
+        <br>
+        <textarea rows="5" placeholder="Mesajın"></textarea>
+        <br>
+        <button onclick="alert('Mesajın gönderildi! 📩')">Gönder</button>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 Kullanıcı. Tüm hakları saklıdır.</p>
+        <p>Offline ve örnek amaçlı bir web sayfasıdır.</p>
+    </footer>
+
+</body>
+</html>
